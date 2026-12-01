@@ -105,7 +105,7 @@
   }
   nav.scrolled{background:rgba(13,17,23,0.97);border-bottom-color:var(--border-bright);}
   .nav-inner{
-    max-width:1080px;margin:0 auto;padding:0 32px;
+    max-width:1140px;margin:0 auto;padding:0 24px;
     height:58px;display:flex;align-items:center;justify-content:space-between;
   }
   .nav-logo{
@@ -122,8 +122,8 @@
 
   .nav-tabs{display:flex;gap:2px;}
   .nav-tab{
-    font-family:var(--mono);font-size:12.5px;color:var(--text-muted);
-    padding:8px 14px;border-radius:6px 6px 0 0;
+    font-family:var(--mono);font-size:12px;color:var(--text-muted);
+    padding:8px 10px;border-radius:6px 6px 0 0;
     border-bottom:2px solid transparent;
     transition:color .2s ease,border-color .2s ease,background .2s ease;
     cursor:pointer;white-space:nowrap;
@@ -168,7 +168,7 @@
   .mobile-menu a:last-child{border-bottom:none;}
   .mobile-menu a:hover{color:var(--green);}
 
-  @media(max-width:760px){
+  @media(max-width:960px){
     .nav-tabs{display:none;}
     .hamburger{display:flex;}
     .mobile-menu{display:block;}
@@ -687,6 +687,7 @@
       <a class="nav-tab" data-target="experience">experience.ts</a>
       <a class="nav-tab" data-target="projects">projects.tsx</a>
       <a class="nav-tab" data-target="log">log.txt</a>
+      <a class="nav-tab" data-target="education">education.sql</a>
       <a class="nav-tab" data-target="certificates">certs.ts</a>
       <a class="nav-tab" data-target="contact">contact.tsx</a>
     </div>
@@ -709,6 +710,8 @@
   <a data-target="experience">experience.ts</a>
   <a data-target="projects">projects.tsx</a>
   <a data-target="log">log.txt</a>
+  <a data-target="education">education.sql</a>
+  <a data-target="certificates">certs.ts</a>
   <a data-target="contact">contact.tsx</a>
 </div>
 
@@ -1485,7 +1488,7 @@ const nav=document.getElementById('nav');
 const tabs=document.querySelectorAll('.nav-tab');
 const prog=document.getElementById('scrollProg');
 const backTop=document.getElementById('backTop');
-const sections=['home','about','skills','experience','projects','log','certificates','contact'];
+const sections=['home','about','skills','experience','projects','log','education','certificates','contact'];
 
 tabs.forEach(tab=>{
   tab.addEventListener('click',()=>{
