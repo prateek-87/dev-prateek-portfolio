@@ -2,7 +2,7 @@
 
 # Prateek Kumar | Portfolio
 
-**AI/ML Engineer · Java Full Stack Developer**
+**AI Engineer · Java Full Stack Developer**
 
 B.Tech CSE (AI & ML) student at ABES Engineering College, Ghaziabad
 
@@ -28,6 +28,7 @@ A fast, responsive, single-page portfolio with a developer-terminal aesthetic. I
 
 - **Zero dependencies:** one `index.html`, no build step, no frameworks
 - **Responsive:** works on mobile, tablet and desktop
+- **Interactive theme switcher:** right-edge semi-wheel and navbar toggle to switch between **GitHub Dark**, **Tokyo Night**, **Light IDE**, and **Neon Cyber** themes (saved in `localStorage`)
 - **AI-style assistant:** rule-based chatbot with quick-reply chips (Summary, Skills, Projects, Experience, Certificates, Contact), running fully in the browser with no API keys
 - **Certificates gallery:** click-to-enlarge lightbox
 - **Downloadable résumé** and direct links to GitHub, LinkedIn and LeetCode
