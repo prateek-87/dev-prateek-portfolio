@@ -45,6 +45,7 @@ Home · About · Skills · Experience · Projects · Log · Education · Certifi
 ├── index.html          # markup, styles and scripts
 ├── Prateek_Resume.pdf  # downloadable résumé
 ├── prateek.jpg         # profile photo
+├── favicon.jpg         # browser tab favicon & brand icon
 ├── screenshot.png      # preview image (README + social cards)
 ├── certs/              # certificate images
 ├── netlify.toml        # Netlify config and security headers
