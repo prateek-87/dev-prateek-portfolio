@@ -16,7 +16,7 @@ B.Tech CSE (AI & ML) student at ABES Engineering College, Ghaziabad
 
 <br>
 
-[![Portfolio preview](screenshot.png)](https://dev-prateek-portfolio.netlify.app/)
+[![Portfolio preview](Screenshot.jpg)](https://dev-prateek-portfolio.netlify.app/)
 
 </div>
 
@@ -47,7 +47,7 @@ Home · About · Skills · Experience · Projects · Log · Education · Certifi
 ├── Prateek_Resume.pdf  # downloadable résumé
 ├── prateek.jpg         # profile photo
 ├── favicon.jpg         # browser tab favicon & brand icon
-├── screenshot.png      # preview image (README + social cards)
+├── Screenshot.jpg      # preview image (README + social cards)
 ├── certs/              # certificate images
 ├── netlify.toml        # Netlify config and security headers
 ├── robots.txt
