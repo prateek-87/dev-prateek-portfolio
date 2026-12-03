@@ -739,9 +739,6 @@
   #photoLightbox.open .lb-overlay{opacity:1;}
   .lb-name{font-family:var(--mono);font-weight:700;font-size:20px;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,0.95),0 0 20px rgba(0,0,0,0.8);display:block;line-height:1.3;z-index:2;position:relative;}
   .lb-role{font-size:12px;color:var(--green);margin-top:6px;display:block;line-height:1.4;text-shadow:0 1px 8px rgba(0,0,0,0.9);z-index:2;position:relative;}
-  .lb-particles{position:absolute;inset:0;pointer-events:none;overflow:hidden;}
-  .lb-p{position:absolute;width:8px;height:8px;border-radius:50%;animation:lbBurst 1.2s ease-out forwards;opacity:0;}
-  @keyframes lbBurst{0%{transform:translate(0,0) scale(1.5);opacity:1;}100%{transform:translate(var(--tx),var(--ty)) scale(0);opacity:0;}}
 
   /* ---- CERTIFICATES ---- */
   .cert-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px;}
@@ -1538,7 +1535,6 @@
     </div>
     <div class="lb-body">
       <img class="lb-img" id="lbImg" src="prateek.jpg" alt="Prateek Kumar">
-      <div class="lb-particles" id="lbParticles"></div>
       <div class="lb-overlay">
         <div class="lb-name">Prateek Kumar</div>
         <div class="lb-role">🟢 AI Intern @ Infosys Springboard · Java Full Stack Developer · IEEE Researcher</div>
@@ -2150,7 +2146,6 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&chatOpen)toggleChat
     lb.classList.add('open');lbOpen=true;
     lbWin.classList.remove('maximised','minimised');
     lbMaximised=false;lbMinimised=false;
-    burstParticles();
   }
   function closeLightbox(e){if(e&&e.target!==lb)return;lb.classList.remove('open');lbOpen=false;}
   function closeLightboxBtn(){lb.classList.remove('open');lbOpen=false;}
@@ -2162,17 +2157,6 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&chatOpen)toggleChat
   function maximiseLightbox(){
     lbMaximised=!lbMaximised;
     lbWin.classList.toggle('maximised',lbMaximised);
-    if(lbMaximised)burstParticles();
-  }
-  function burstParticles(){
-    const c=document.getElementById('lbParticles');c.innerHTML='';
-    const colors=['#A78BFA','#3FB950','#F0B72F','#58A6FF','#FF5F57','#28C840'];
-    for(let i=0;i<28;i++){
-      const p=document.createElement('div');p.className='lb-p';
-      const angle=Math.random()*360,dist=80+Math.random()*140;
-      p.style.cssText=`left:50%;top:50%;background:${colors[i%colors.length]};--tx:${Math.cos(angle*Math.PI/180)*dist}px;--ty:${Math.sin(angle*Math.PI/180)*dist}px;animation-delay:${Math.random()*0.3}s;animation-duration:${0.9+Math.random()*0.6}s;width:${5+Math.random()*8}px;height:${5+Math.random()*8}px;`;
-      c.appendChild(p);
-    }
   }
   document.addEventListener('keydown',e=>{if(e.key==='Escape'&&lbOpen)closeLightboxBtn();});
 
